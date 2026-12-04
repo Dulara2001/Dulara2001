@@ -76,139 +76,79 @@ class Dulara(engineer.AI):
   &nbsp;Featured Work
 </h2>
 
-<!-- ─────────── 1. Caption Fixer Agent ─────────── -->
 <div align="center">
-
-<a href="https://github.com/Dulara2001/Caption-Fixer-Agent">
-  <img src="https://capsule-render.vercel.app/api?type=soft&color=0:8E2DE2,100:4A00E0&height=120&section=header&text=%F0%9F%8E%AC%20Sinhala%20Caption%20Fixer%20Agent&fontSize=34&fontColor=ffffff&fontAlignY=42&animation=fadeIn&desc=LangGraph%20%E2%80%A2%20Gemini%20%E2%80%A2%20Whisper%20%E2%80%A2%20Forced%20Alignment&descSize=16&descAlignY=72" width="100%"/>
-</a>
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=17&duration=3000&pause=900&color=B388FF&center=true&vCenter=true&width=750&lines=Auto-captions+can't+handle+Sinhala...+so+I+built+an+agent+that+can+%F0%9F%A7%A0;Finds+where+I+went+off-script+%E2%86%92+listens+%E2%86%92+fixes+%E2%86%92+asks+me+first+%E2%9C%85;Word-by-word+.srt+ready+for+CapCut%2C+Premiere+%26+YouTube+%F0%9F%8E%A5" alt="typing"/>
-
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=17&duration=2800&pause=800&color=00F2FE&center=true&vCenter=true&width=750&lines=%F0%9F%8E%AC+An+agent+that+fixes+Sinhala+captions;%F0%9F%96%BC%EF%B8%8F+RFPs+that+pick+their+own+images;%F0%9F%8E%99%EF%B8%8F+Talk+to+your+accounting+data;%F0%9F%91%81%EF%B8%8F+Same+person%2C+different+camera%3F+Tracked;%F0%9F%93%B0+Investors+wake+up+to+scored+news" alt="typing"/>
 </div>
 
-> 🔁 **Align → Check → Fix loop:** Meta MMS forced alignment scores every word, flags bad spots (low scores, long silences, stretched words), then a **ReAct agent** uses `listen()` (Whisper) and `replace_in_script()` tools to repair the script — with a **human-in-the-loop** approval step via LangGraph `interrupt()`.
-
-<p align="center">
-<img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langgraph&logoColor=white"/>
-<img src="https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white"/>
-<img src="https://img.shields.io/badge/Whisper-412991?style=flat-square&logo=openai&logoColor=white"/>
-<img src="https://img.shields.io/badge/Meta%20MMS-0467DF?style=flat-square&logo=meta&logoColor=white"/>
-<img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white"/>
-<img src="https://img.shields.io/badge/ffmpeg-007808?style=flat-square&logo=ffmpeg&logoColor=white"/>
-<a href="https://github.com/Dulara2001/Caption-Fixer-Agent"><img src="https://img.shields.io/badge/View%20Repo-%E2%86%92-B388FF?style=flat-square&logo=github"/></a>
-</p>
-
-<br/>
-
-<!-- ─────────── 2. Multimodal RFP ─────────── -->
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=soft&color=0:000428,100:00f2fe&height=120&section=header&text=%F0%9F%96%BC%EF%B8%8F%20Multimodal%20RFP%20Automation&fontSize=34&fontColor=ffffff&fontAlignY=42&animation=fadeIn&desc=%F0%9F%87%A6%F0%9F%87%BA%20Australian%20Client%20%E2%80%A2%20OpenAI%20CLIP%20%E2%80%A2%20RAG&descSize=16&descAlignY=72" width="100%"/>
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=17&duration=3000&pause=900&color=00F2FE&center=true&vCenter=true&width=750&lines=Text-only+tenders+%E2%86%92+text+%2B+images+%F0%9F%93%84%E2%9E%95%F0%9F%96%BC%EF%B8%8F;The+right+logo%2C+photo+%26+diagram+%E2%80%94+placed+automatically" alt="typing"/>
-
-</div>
-
-> Extracts images from knowledge-base documents, embeds them with **OpenAI CLIP**, and matches them to each draft section by **text–image similarity** — so every RFP ships with the right visuals.
-
-<p align="center">
-<img src="https://img.shields.io/badge/OpenAI%20CLIP-412991?style=flat-square&logo=openai&logoColor=white"/>
-<img src="https://img.shields.io/badge/LLMs-000000?style=flat-square&logo=openai&logoColor=white"/>
-<img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white"/>
-<img src="https://img.shields.io/badge/Vector%20Search-0e75b6?style=flat-square"/>
-</p>
-
-<br/>
-
-<!-- ─────────── 3. Voicebot ─────────── -->
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=soft&color=0:f12711,100:f5af19&height=120&section=header&text=%F0%9F%8E%99%EF%B8%8F%20Real-Time%20AI%20Voicebot&fontSize=34&fontColor=ffffff&fontAlignY=42&animation=fadeIn&desc=Built%20for%20SimpleBooks%20%E2%80%A2%20OpenAI%20Realtime%20API&descSize=16&descAlignY=72" width="100%"/>
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=17&duration=3000&pause=900&color=F5AF19&center=true&vCenter=true&width=750&lines=%22Hey%2C+what+were+my+expenses+last+month%3F%22+%F0%9F%97%A3%EF%B8%8F;Talk+to+your+accounting+data+%E2%80%94+in+real+time+%E2%9A%A1" alt="typing"/>
-
-</div>
-
-> Low-latency voice assistant streaming over **WebSockets**, with every answer **grounded in business accounting data via RAG**.
-
-<p align="center">
-<img src="https://img.shields.io/badge/OpenAI%20Realtime-412991?style=flat-square&logo=openai&logoColor=white"/>
-<img src="https://img.shields.io/badge/RAG-0e75b6?style=flat-square"/>
-<img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white"/>
-<img src="https://img.shields.io/badge/WebSockets-010101?style=flat-square&logo=socketdotio&logoColor=white"/>
-</p>
-
-<br/>
-
-<!-- ─────────── 4. Visitor Tracking ─────────── -->
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=soft&color=0:11998e,100:38ef7d&height=120&section=header&text=%F0%9F%91%81%EF%B8%8F%20Multi-Camera%20Visitor%20Tracking&fontSize=34&fontColor=ffffff&fontAlignY=42&animation=fadeIn&desc=YOLO%20%E2%80%A2%20ByteTrack%20%E2%80%A2%20InsightFace%20%E2%80%A2%20Milvus%20%E2%80%A2%20Kafka&descSize=16&descAlignY=72" width="100%"/>
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=17&duration=3000&pause=900&color=38EF7D&center=true&vCenter=true&width=750&lines=Detect+%E2%86%92+Track+%E2%86%92+Recognise+%E2%86%92+Stream+%F0%9F%8E%A5;Same+person%2C+different+camera%3F+I+know+%F0%9F%98%8E" alt="typing"/>
-
-</div>
-
-> Real-time system that follows people **across multiple camera feeds**, stores face embeddings in a **vector DB** and streams events live.
-
-<p align="center">
-<img src="https://img.shields.io/badge/YOLO-00FFFF?style=flat-square&logo=yolo&logoColor=black"/>
-<img src="https://img.shields.io/badge/ByteTrack-5C3EE8?style=flat-square"/>
-<img src="https://img.shields.io/badge/InsightFace-FF6F00?style=flat-square"/>
-<img src="https://img.shields.io/badge/Milvus-00A1EA?style=flat-square&logo=milvus&logoColor=white"/>
-<img src="https://img.shields.io/badge/Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white"/>
-</p>
-
-<br/>
-
-<!-- ─────────── 5. News Intelligence ─────────── -->
-<div align="center">
-
-<a href="https://github.com/Dulara2001/Nventures-News-Feed-System">
-  <img src="https://capsule-render.vercel.app/api?type=soft&color=0:232526,100:414345&height=120&section=header&text=%F0%9F%93%B0%20Startup%20News%20Intelligence&fontSize=34&fontColor=ffffff&fontAlignY=42&animation=fadeIn&desc=Built%20for%20nVentures%20(VC%20firm)%20%E2%80%A2%20LLM%20Scoring%20%E2%80%A2%20GCP&descSize=16&descAlignY=72" width="100%"/>
-</a>
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=17&duration=3000&pause=900&color=CCCCCC&center=true&vCenter=true&width=750&lines=Every+night%3A+collect+%E2%86%92+classify+%E2%86%92+score+%E2%86%92+serve+%F0%9F%8C%99;Investors+wake+up+to+the+news+that+matters+%E2%98%95" alt="typing"/>
-
-</div>
-
-> Automated pipeline on **Cloud Run + Cloud Scheduler** that scores startup-ecosystem news with an LLM and serves a filterable dashboard.
-
-<p align="center">
-<img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white"/>
-<img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white"/>
-<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white"/>
-<img src="https://img.shields.io/badge/Cloud%20Run-4285F4?style=flat-square&logo=googlecloud&logoColor=white"/>
-<img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white"/>
-</p>
-
-<br/>
-
-<!-- ─────────── 6 & 7. Compact pair ─────────── -->
 <table>
+<tr>
+<td colspan="2" align="center">
+
+<a href="https://github.com/Dulara2001/Caption-Fixer-Agent"><img src="https://capsule-render.vercel.app/api?type=soft&color=0:8E2DE2,100:4A00E0&height=90&section=header&text=%F0%9F%8E%AC%20Sinhala%20Caption%20Fixer%20Agent&fontSize=30&fontColor=ffffff&fontAlignY=40&animation=fadeIn&desc=Align%20%E2%86%92%20Check%20%E2%86%92%20Fix%20%E2%80%A2%20Human-in-the-loop&descSize=14&descAlignY=72" width="100%"/></a>
+
+Word-by-word Sinhala `.srt` captions — a **LangGraph ReAct agent** finds where I went off-script, listens with Whisper, proposes a fix and asks before changing anything.
+
+<img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langgraph&logoColor=white"/> <img src="https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white"/> <img src="https://img.shields.io/badge/Whisper-412991?style=flat-square&logo=openai&logoColor=white"/> <img src="https://img.shields.io/badge/Meta%20MMS-0467DF?style=flat-square&logo=meta&logoColor=white"/> <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white"/>
+
+</td>
+</tr>
 <tr>
 <td width="50%" valign="top" align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=soft&color=0:c94b4b,100:4b134f&height=90&section=header&text=%F0%9F%9B%A1%EF%B8%8F%20Insurance%20Chatbot&fontSize=26&fontColor=ffffff&fontAlignY=45&animation=fadeIn&desc=Built%20for%20HNB%20Assurance&descSize=13&descAlignY=75" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=soft&color=0:000428,100:00f2fe&height=80&section=header&text=%F0%9F%96%BC%EF%B8%8F%20Multimodal%20RFP&fontSize=26&fontColor=ffffff&fontAlignY=42&animation=fadeIn&desc=%F0%9F%87%A6%F0%9F%87%BA%20Australian%20client&descSize=13&descAlignY=75" width="100%"/>
 
-Multilingual RAG assistant grounded on **live-scraped** product pages.
+Auto-places the right logos, photos & diagrams in tenders using **CLIP** text–image matching.
 
-<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white"/>
-<img src="https://img.shields.io/badge/ChromaDB-FF6446?style=flat-square"/>
+<img src="https://img.shields.io/badge/CLIP-412991?style=flat-square&logo=openai&logoColor=white"/> <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white"/>
 
 </td>
 <td width="50%" valign="top" align="center">
 
-<a href="https://github.com/Dulara2001/LineaFlex">
-<img src="https://capsule-render.vercel.app/api?type=soft&color=0:f7971e,100:ffd200&height=90&section=header&text=%E2%9C%8B%20Hand-Motion%20Monitoring&fontSize=26&fontColor=ffffff&fontAlignY=45&animation=fadeIn&desc=%F0%9F%8F%86%20Grade%20A%20%E2%80%A2%20MAS%20Linea%20Aqua&descSize=13&descAlignY=75" width="100%"/>
-</a>
+<img src="https://capsule-render.vercel.app/api?type=soft&color=0:f12711,100:f5af19&height=80&section=header&text=%F0%9F%8E%99%EF%B8%8F%20AI%20Voicebot&fontSize=26&fontColor=ffffff&fontAlignY=42&animation=fadeIn&desc=Built%20for%20SimpleBooks&descSize=13&descAlignY=75" width="100%"/>
+
+Real-time voice assistant answering from accounting data via **RAG**.
+
+<img src="https://img.shields.io/badge/OpenAI%20Realtime-412991?style=flat-square&logo=openai&logoColor=white"/> <img src="https://img.shields.io/badge/WebSockets-010101?style=flat-square&logo=socketdotio&logoColor=white"/>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top" align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=soft&color=0:11998e,100:38ef7d&height=80&section=header&text=%F0%9F%91%81%EF%B8%8F%20Visitor%20Tracking&fontSize=26&fontColor=ffffff&fontAlignY=42&animation=fadeIn&desc=Multi-camera%20%E2%80%A2%20Real-time&descSize=13&descAlignY=75" width="100%"/>
+
+Detects, tracks & recognises people **across cameras**, streaming events live.
+
+<img src="https://img.shields.io/badge/YOLO-00FFFF?style=flat-square&logo=yolo&logoColor=black"/> <img src="https://img.shields.io/badge/ByteTrack-5C3EE8?style=flat-square"/> <img src="https://img.shields.io/badge/Milvus-00A1EA?style=flat-square&logo=milvus&logoColor=white"/> <img src="https://img.shields.io/badge/Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white"/>
+
+</td>
+<td width="50%" valign="top" align="center">
+
+<a href="https://github.com/Dulara2001/Nventures-News-Feed-System"><img src="https://capsule-render.vercel.app/api?type=soft&color=0:232526,100:414345&height=80&section=header&text=%F0%9F%93%B0%20News%20Intelligence&fontSize=26&fontColor=ffffff&fontAlignY=42&animation=fadeIn&desc=Built%20for%20nVentures%20(VC)&descSize=13&descAlignY=75" width="100%"/></a>
+
+Nightly pipeline that **scores startup news with an LLM** for investors.
+
+<img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white"/> <img src="https://img.shields.io/badge/Cloud%20Run-4285F4?style=flat-square&logo=googlecloud&logoColor=white"/> <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white"/>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top" align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=soft&color=0:c94b4b,100:4b134f&height=80&section=header&text=%F0%9F%9B%A1%EF%B8%8F%20Insurance%20Chatbot&fontSize=26&fontColor=ffffff&fontAlignY=42&animation=fadeIn&desc=Built%20for%20HNB%20Assurance&descSize=13&descAlignY=75" width="100%"/>
+
+Multilingual RAG assistant grounded on **live-scraped** product pages.
+
+<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white"/> <img src="https://img.shields.io/badge/ChromaDB-FF6446?style=flat-square"/>
+
+</td>
+<td width="50%" valign="top" align="center">
+
+<a href="https://github.com/Dulara2001/LineaFlex"><img src="https://capsule-render.vercel.app/api?type=soft&color=0:f7971e,100:ffd200&height=80&section=header&text=%E2%9C%8B%20Hand-Motion%20Monitor&fontSize=26&fontColor=ffffff&fontAlignY=42&animation=fadeIn&desc=%F0%9F%8F%86%20Grade%20A%20%E2%80%A2%20MAS%20Linea%20Aqua&descSize=13&descAlignY=75" width="100%"/></a>
 
 Checks sewing operators' hand motions against standard processes, **live**.
 
-<img src="https://img.shields.io/badge/MediaPipe-0097A7?style=flat-square&logo=google&logoColor=white"/>
-<img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white"/>
-<img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white"/>
+<img src="https://img.shields.io/badge/MediaPipe-0097A7?style=flat-square&logo=google&logoColor=white"/> <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white"/> <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white"/>
 
 </td>
 </tr>
