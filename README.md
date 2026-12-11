@@ -172,22 +172,7 @@ Checks sewing operators' hand motions against standard processes, **live**.
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
 
-<!-- ═══════════════════════════════ STATS ═══════════════════════════════ -->
-<h2 align="left">
-  <img src="https://media.giphy.com/media/fLsd7AjdFZfDK4Bmym/giphy.gif" width="35">
-  &nbsp;GitHub Galaxy
-</h2>
 
-<div align="center">
-
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=Dulara2001&show_icons=true&theme=tokyonight&hide_border=true&bg_color=00000000&title_color=00f2fe&icon_color=00f2fe&text_color=ffffff&count_private=true&include_all_commits=true"/>
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Dulara2001&layout=compact&theme=tokyonight&hide_border=true&bg_color=00000000&title_color=00f2fe&text_color=ffffff&langs_count=8"/>
-
-<img src="https://streak-stats.demolab.com?user=Dulara2001&theme=tokyonight&hide_border=true&background=00000000&ring=00F2FE&fire=FF6B6B&currStreakLabel=00F2FE" width="60%"/>
-
-<img src="https://github-profile-trophy.vercel.app/?username=Dulara2001&theme=radical&no-frame=true&no-bg=true&margin-w=6&row=1&column=7" width="100%"/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Dulara2001&bg_color=00000000&color=00f2fe&line=0e75b6&point=ffffff&area=true&area_color=0e75b6&hide_border=true" width="100%"/>
 
 <!-- 🐍 Animated snake eating your contributions (needs the GitHub Action in snake_workflow.txt) -->
 <picture>
